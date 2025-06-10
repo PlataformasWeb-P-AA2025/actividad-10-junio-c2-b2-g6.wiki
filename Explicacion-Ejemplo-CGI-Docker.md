@@ -47,3 +47,9 @@ Imprime el contenido HTML
 ### Ejecucion `docker run -d -p 8080:80 apache-cgi`
 
 ![imagen](https://github.com/user-attachments/assets/e04c6240-25c0-43c9-80b2-e7d7e239ca90)
+
+
+## Resultado
+
+![imagen](https://github.com/user-attachments/assets/1df5d857-e569-4a23-9b80-f54faca30d46)
+
